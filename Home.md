@@ -1,1 +1,1 @@
-Welcome to the searchbit wiki!
+Welcome to the Searchbit wiki!
