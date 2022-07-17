@@ -17,7 +17,7 @@ Run this command in some easily accessible folder to install* or if installed st
 
 \* Searchbit is going to be installed in a folder named `searchbit`.
 ```bash
-(ls index.js && clear && npm run start || ls searchbit &&cd searchbit && clear && npm run start) || (clear && echo "Cloning repositary" && git clone --quiet https://github.com/filip-769/searchbit.git &&cd searchbit && echo "Repositary cloned" && echo "Installing dependencies" && npm i --silent && echo "Dependencies installed" && echo "Running server" && npm run start)
+(ls index.js && clear && npm start || ls searchbit &&cd searchbit && clear && npm start) || (clear && echo "Cloning repositary" && git clone --quiet https://github.com/filip-769/searchbit.git &&cd searchbit && echo "Repositary cloned" && echo "Installing dependencies" && npm i --silent && echo "Dependencies installed" && echo "Running server" && npm start)
 ```
 If everything worked you should be able to visit `http://localhost:PORT`.
 
@@ -28,6 +28,6 @@ To install, run these commands in any empty directory.
 - `npm i`
 
 To start server, run this command in that directory.
-- `npm run start`
+- `npm start`
 
 If everything worked you should be able to visit `http://localhost:PORT`.
