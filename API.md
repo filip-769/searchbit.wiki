@@ -26,4 +26,6 @@ Set settings in cookies.
 Send url encoded form with each key containing path in json config.
 
 
+***
+
 There aren't any CSRF protections!
