@@ -1,7 +1,10 @@
 # API
 
+## GET /
+Redirect to /search
+
 ## GET /search
-Search for something.
+Search or home page.
 - e - comma separated list of search engines
 - f - format (json/html)
 - t - search type (web/image/autocomplete)
