@@ -1,7 +1,9 @@
 # Installation
 
-## Option one - installation using docker
-WIP
+## Option one - installation using Docker
+
+1) `docker pull filip769/searchbit:VERSION_TO_INSTALL` 
+2) `docker run -p YOUR_PORT:14734 filip769/searchbit:INSTALLED_VERSION`
 
 ## Option two - direct installation command into folder
 ### Prerequisites
