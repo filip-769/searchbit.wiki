@@ -1,4 +1,4 @@
 ## Public Instances
 | URL                                   | Notes                                   | Hosting                     |
 |---------------------------------------|-----------------------------------------|-----------------------------|
-| https://searchbit.privateweb.eu.org/  | official, currently down :(             | https://skyhosting.org/     |
+| http://38.242.228.151:2008/           | **NO HTTPS**                            | https://skyhosting.org/     |
